@@ -31,6 +31,37 @@
 
 ## Bouwfase 👩🏾‍💻
 
+**In de body een id gemaakt voor de loader**
+```ejs
+    <body>
+
+<div id="preloader"></div>
+```
+**Styling van de loader**
+
+```css
+ /*loader */
+#preloader{
+    background: #E5EFF1 url(assets/loader.gif) no-repeat center center;
+    background-size: 25%;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    z-index: 100;
+}
+```
+
+**JS gekoppeld aan de loader waneer de data ingehaald is is de loader niet meer zichtbaar.**
+
+``` js
+
+/* loader */
+var loader = document.getElementById("preloader");
+window.addEventListener("load", function(){
+  loader.style.display = "none";
+})
+```
+
 ## Error 🛠
 
 ## Usertest 👩🏾‍🔬
