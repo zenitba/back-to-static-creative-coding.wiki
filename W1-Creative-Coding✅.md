@@ -14,11 +14,18 @@
 
 ## Thema 👩🏾‍🎨
 
+<img width="964" alt="Schermafbeelding 2023-12-05 om 20 23 28" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/480a84ff-eb0e-4876-99ea-b1f7b838d7a0">
+
 ## Inspiratie 👩🏾‍🎨
+<img width="1267" alt="Schermafbeelding 2023-12-05 om 20 25 02" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/2aa15c69-7393-4d7c-8ad8-57fdd48dc3f7">
 
 ## Wireflow🎨
 
+<img width="421" alt="Schermafbeelding 2023-12-05 om 20 52 06" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/5423a045-048d-41ff-a983-825ddf491552">
+
 ## Breakdown schets🎨
+
+<img width="435" alt="Schermafbeelding 2023-12-05 om 20 51 16" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/8ed3d1d3-fd47-4020-b8d1-2031a3132c3f">
 
 # 3. Bouwen🛠
 
