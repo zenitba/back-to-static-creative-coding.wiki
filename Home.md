@@ -2,8 +2,8 @@ Welcome to the back-to-static-creative-coding wiki!
 
 **🌍 Vind je weg door deze wiki**
 
-* [1.0Analyseren🔎]()
+* [W1 Creative Coding✅]()
 
-* [2.0Ontwerpen🎨]()
+* [W2 Creative Coding✅]()
 
-* [3.0Bouwen🛠]()
+* [W3 Creative Coding✅()
