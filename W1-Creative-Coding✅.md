@@ -76,6 +76,10 @@ window.addEventListener("load", function(){
 
 >https://cssloaders.github.io
 
+## Error
+
+Door de website heen wordt veel gebruik gemaakt van z-index waardoor de loader niet op de eerste laag zit van de website.
+
 ## Usertest 👩🏾‍🔬
 
 [Bekijk de usertest](https://github.com/zenitba/back-to-static-creative-coding/issues/1)
