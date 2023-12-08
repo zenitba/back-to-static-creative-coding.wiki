@@ -79,3 +79,19 @@ window.addEventListener("load", function(){
 ## Usertest 👩🏾‍🔬
 
 [Bekijk de usertest](https://github.com/zenitba/back-to-static-creative-coding/issues/1)
+
+## Feedback
+
+Afgelopen woensdag heb ik mijn werk gepresenteerd aan mijn medestudenten hier zijn de tips en tops.
+
+**Tips**
+
+Volgende keer de concept niet letterlijk nemen.
+
+misschien een leuke twist erbij doen zoals smiley om het nog afwul te maken.
+
+**Tops**
+
+Leuke pageloader jammer dat hij snel weg gaat:(
+
+<img width="322" alt="Schermafbeelding 2023-12-08 om 11 38 49" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/d6323c74-9ff1-4405-9863-afc4c28bf0c8">
