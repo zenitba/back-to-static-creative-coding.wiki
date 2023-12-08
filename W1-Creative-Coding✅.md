@@ -38,9 +38,9 @@
 
 **In de body een id gemaakt voor de loader**
 ```ejs
-    <body>
-
-<div id="preloader"></div>
+<body data-sveltekit-preload-data="hover">
+	<div style="display: contents">%sveltekit.body%</div>
+	<div id="preloader"></div>
 ```
 **Styling van de loader**
 
