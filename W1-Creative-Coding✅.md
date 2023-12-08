@@ -94,4 +94,6 @@ misschien een leuke twist erbij doen zoals smiley om het nog afwul te maken.
 
 Leuke pageloader jammer dat hij snel weg gaat:(
 
+ik heb de loader ook aan mijn teamgenoten gepresenteerd en we zijn het met elkaar eens dat we de loader kunnen gebruiken voor de leertaak alleen inplaats van een angry punk kunnen we een waterdruppel doen.
+
 <img width="322" alt="Schermafbeelding 2023-12-08 om 11 38 49" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/d6323c74-9ff1-4405-9863-afc4c28bf0c8">
