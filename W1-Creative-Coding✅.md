@@ -19,6 +19,9 @@
 ## Inspiratie 👩🏾‍🎨
 <img width="1267" alt="Schermafbeelding 2023-12-05 om 20 25 02" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/2aa15c69-7393-4d7c-8ad8-57fdd48dc3f7">
 
+
+<img width="1260" alt="Schermafbeelding 2023-12-08 om 10 51 42" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/4d2d6393-622e-4beb-bf6d-3467704d5419">
+
 ## Wireflow🎨
 
 <img width="421" alt="Schermafbeelding 2023-12-05 om 20 52 06" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/5423a045-048d-41ff-a983-825ddf491552">
@@ -30,6 +33,8 @@
 # 3. Bouwen🛠
 
 ## Bouwfase 👩🏾‍💻
+
+![4Sei](https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/9c790827-1278-4358-8f27-1bcb6efd0d00)
 
 **In de body een id gemaakt voor de loader**
 ```ejs
@@ -61,6 +66,15 @@ window.addEventListener("load", function(){
   loader.style.display = "none";
 })
 ```
+**Bronnen**
+
+>https://www.youtube.com/watch?v=GFkorypkXsQ
+
+>https://loading.io/css/
+
+>https://nl.pinterest.com
+
+>https://cssloaders.github.io
 
 ## Usertest 👩🏾‍🔬
 
