@@ -13,17 +13,109 @@
 # 2. Ontwerp🎨
 
 ## Thema 👩🏾‍🎨
+<img width="1037" alt="Schermafbeelding 2023-12-12 om 20 34 38" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/6d2c7e51-4caa-4d18-a373-46ca5ecae031">
+
 
 ## Inspiratie 👩🏾‍🎨
+
+<img width="927" alt="Schermafbeelding 2023-12-12 om 20 41 56" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/cb484934-1607-424a-9c94-da9e1a9be0f5">
+
+<img width="924" alt="Schermafbeelding 2023-12-12 om 20 42 33" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/5830a504-2a60-443a-8b06-2c4164492d77">
+
+**Bronnen**
+
+>https://www.youtube.com/watch?v=52tQqP0T14U
+
+>https://codemyui.com/tag/halloween/
+
+>https://dev.to/therickedge/spooky-halloween-css-animations-39mk
 
 ## Wireflow🎨
 
 ## Breakdown schets🎨
 
+
+<img width="409" alt="Schermafbeelding 2023-12-12 om 21 16 32" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/873247a4-4a40-4b33-ba1b-6728edb5a941">
+
+
+<img width="608" alt="Schermafbeelding 2023-12-12 om 21 15 57" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/c6d30d84-f0ff-4f92-a4c7-071961759a57">
+
+
 # 3. Bouwen🛠
 
-## Bouwfase 👩🏾‍💻
+**Ik begon met het opzetten van de HTML-structuur voor de spinanimatie. Ik creëerde een div met de klasse .spider om alle elementen van de spin te bevatten.**
+```html 
 
-## Error 🛠
+  <!-- De spider-animatie -->
+  <div
+    class="spider"
+  >
+    <!-- Het spinnenweb -->
+    <div
+      class="spiderweb"
+    ></div>
 
+    <!-- Het lichaam van de spin -->
+    <div
+      class="body"
+    >
+      <!-- De ogen van de spin -->
+      <div
+        class="eye left"
+      ></div>
+      <div
+        class="eye right"
+      ></div>
+    </div>
+
+    <!-- De poten van de spin -->
+    <div
+      class="legs left"
+    >
+      <div
+        class="leg"
+      ></div>
+      <div
+        class="leg"
+      ></div>
+      <div
+        class="leg"
+      ></div>
+    </div>
+    <div
+      class="legs right"
+    >
+      <div
+        class="leg"
+      ></div>
+      <div
+        class="leg"
+      ></div>
+      <div
+        class="leg"
+      ></div>
+    </div>
+  </div>
+```
+**Vervolgens ging ik naar de CSS en heb ik elk deel van de spin vormgegeven, zoals het lichaam, de ogen en de poten**
+```css
+.spider .body {
+}
+/* Stijl voor de ogen van de spin */
+.spider .body .eye {
+}
+/* Stijl voor de poten van de spin */
+.spider .legs .leg {
+}
+```
+**Voor de animaties maakte ik gebruik van keyframes. Zo creëerde ik de wieg-animatie voor de spin en de beweging van de ogen.**
+```css
+/* Animatie voor het wiegen van de spin */
+@keyframes swing {
+}
+
+/* Animatie voor het kijken van de ogen van de spin */
+@keyframes look {
+}
+```
 ## Usertest 👩🏾‍🔬
