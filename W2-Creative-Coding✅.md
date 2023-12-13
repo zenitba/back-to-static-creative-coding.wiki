@@ -18,9 +18,17 @@
 
 ## Inspiratie 👩🏾‍🎨
 
+**Spookyy**
+
 <img width="927" alt="Schermafbeelding 2023-12-12 om 20 41 56" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/cb484934-1607-424a-9c94-da9e1a9be0f5">
 
 <img width="924" alt="Schermafbeelding 2023-12-12 om 20 42 33" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/5830a504-2a60-443a-8b06-2c4164492d77">
+
+**Brutalism**
+
+<img width="924" alt="Schermafbeelding 2023-12-13 om 13 46 16" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/2c290e43-fdb5-4ee3-8fcc-d9f1c43f811d">
+
+<img width="924" alt="Schermafbeelding 2023-12-13 om 13 47 27" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/fce1fb6c-5e86-49b6-b87d-8787b57ecb67">
 
 **Bronnen**
 
@@ -31,8 +39,6 @@
 >https://dev.to/therickedge/spooky-halloween-css-animations-39mk
 
 >https://nl.pinterest.com
-
-## Wireflow🎨
 
 ## Breakdown schets🎨
 
