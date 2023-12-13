@@ -30,6 +30,8 @@
 
 >https://dev.to/therickedge/spooky-halloween-css-animations-39mk
 
+>https://nl.pinterest.com
+
 ## Wireflow🎨
 
 ## Breakdown schets🎨
