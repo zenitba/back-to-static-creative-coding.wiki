@@ -51,6 +51,8 @@
 
 # 3. Bouwen🛠
 
+
+
 **Ik begon met het opzetten van de HTML-structuur voor de spinanimatie. Ik creëerde een div met de klasse .spider om alle elementen van de spin te bevatten.**
 ```html 
 
@@ -126,4 +128,30 @@
 @keyframes look {
 }
 ```
-## Usertest 👩🏾‍🔬
+Voor de lopende tekst
+```html
+  <marquee
+    width="100%"
+    direction="left"
+  >
+    <span
+      >EEN NIEUWE
+      GENERATIE
+      HYDROLGEN</span
+    >
+    <span
+      >CONCREET OP
+      WATER EN BODEM</span
+    >
+    <span
+      >WIJ ZIJN
+      SPATWATER</span
+    >
+  </marquee>
+```
+## Feedback
+
+* buiten het project werken 
+* brutaliasm toepassen
+
+<img width="1440" alt="d" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/b847b20b-19ea-4015-8d5f-b1349d6581ec">
