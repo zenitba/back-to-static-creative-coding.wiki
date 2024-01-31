@@ -91,3 +91,5 @@ De golvende effecten:
 3. **Transformations en animatie:**
    - De eigenschap `transform-origin: 50% 50%;` plaatst het draaipunt van de transformatie in het midden van de golfelementen.
    - De rotatie van de golfelementen wordt bereikt door de `@keyframes spin` animatie, die een 360 graden rotatie geeft. Deze animatie is continu (`infinite`) en lineair (`linear`).
+
+<img width="1435" alt="Schermafbeelding 2024-01-31 om 13 56 54" src="https://github.com/zenitba/back-to-static-creative-coding/assets/112856019/64f569db-08c1-4494-b788-3798827db160">
